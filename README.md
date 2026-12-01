@@ -2,7 +2,9 @@
 
 אפליקציית ווב משותפת לרשימת קניות משפחתית. כל בן משפחה מוסיף מה שחסר מהטלפון, והרשימה מתעדכנת אצל כולם בזמן אמת.
 
-**כתובת חיה:** https://alaluf-family-list.netlify.app
+**כתובות:**
+- **פרודקשן (ענף `main`):** https://alaluf-family-list.netlify.app
+- **dev (ענף `dev`):** https://dev--alaluf-family-list.netlify.app
 
 A shared, real-time family shopping list (Hebrew, RTL). Vanilla JS PWA on Firebase (Firestore + anonymous auth), hosted on Netlify.
 
